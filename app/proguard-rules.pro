@@ -1,0 +1,18 @@
+-keepattributes *Annotation*, InnerClasses, Signature, EnclosingMethod
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+-dontwarn kotlinx.serialization.**
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn org.joda.time.**
+-dontwarn com.google.api.client.**
+-keep class okhttp3.** { *; }
+-keep interface okhttp3.** { *; }
+-keep class okio.** { *; }
+-keep class kotlinx.serialization.** { *; }
+-keep class androidx.security.crypto.** { *; }
+-keep class app.vukho.service.TranslateService { *; }
+-keep class app.vukho.ui.ConsentActivity { *; }
+-keep class app.vukho.tile.TranslateTileService { *; }

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">В ухо</string>
+    <string name="tile_label">В ухо</string>
+    <string name="channel_name">Перевод</string>
+    <string name="channel_desc">Показывает, что перевод звука включён</string>
+    <string name="a11y_label">В ухо: раздельная громкость</string>
+    <string name="a11y_description">Даёт переводу свою громкость, отдельную от громкости медиа. Тогда оригинал можно сделать тише, не приглушая перевод. Служба не читает экран и не получает никаких событий.</string>
+</resources>
