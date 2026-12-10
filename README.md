@@ -8,7 +8,7 @@
 [![Release](https://img.shields.io/github/v/release/arkh1episkop/vukho?label=release&color=2ea44f)](https://github.com/arkh1episkop/vukho/releases/latest)
 [![Android 10+](https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white)](#требования)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange.svg)](LICENSE)
 
 [Скачать APK](https://github.com/arkh1episkop/vukho/releases/latest) · [Установка](#установка) · [English](#english)
 
@@ -93,7 +93,13 @@ echo "sdk.dir=$ANDROID_HOME" > local.properties
 
 ## Лицензия
 
-Код распространяется по лицензии [MIT](LICENSE). Шрифт [Inter](https://github.com/rsms/inter) в `app/src/main/res/font/` распространяется по SIL Open Font License 1.1, текст лицензии лежит в [`third_party/inter/LICENSE.txt`](third_party/inter/LICENSE.txt).
+Код распространяется по лицензии [PolyForm Noncommercial 1.0.0](LICENSE).
+
+- Бесплатно пользоваться приложением и изменять его можно для личных и некоммерческих целей.
+- Продавать приложение, а также использовать его или его код в коммерческих целях запрещено.
+- Для коммерческой лицензии напишите автору через [Issues](https://github.com/arkh1episkop/vukho/issues) в этом репозитории.
+
+Шрифт [Inter](https://github.com/rsms/inter) в `app/src/main/res/font/` распространяется по SIL Open Font License 1.1, текст лицензии лежит в [`third_party/inter/LICENSE.txt`](third_party/inter/LICENSE.txt).
 
 Gemini и Google AI Studio — продукты Google. Проект не связан с Google и не одобрен им.
 
@@ -114,4 +120,4 @@ Gemini и Google AI Studio — продукты Google. Проект не свя
 
 **Limitations:** DRM apps (e.g. Netflix) output silence. Android asks for screen-capture consent every session (only audio is used). While translation is on, the captured audio is sent to Google's Gemini API under your key.
 
-License: [MIT](LICENSE).
+**License:** [PolyForm Noncommercial 1.0.0](LICENSE). Free for personal and non-commercial use and modification. Selling the app or using it or its code commercially is prohibited. For a commercial license, contact the author via [GitHub Issues](https://github.com/arkh1episkop/vukho/issues).
